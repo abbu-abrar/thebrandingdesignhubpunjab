@@ -270,7 +270,7 @@ $("#lang").onchange=e=>{L=e.target.value;try{localStorage.setItem("bdh_lang",L)}
 $("#bg").onclick=()=>{const o=$("#menu").classList.toggle("open");$("#bg").setAttribute("aria-expanded",o)};
 $$("#menu a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
 addEventListener("scroll",()=>$("#hd").classList.toggle("sc",scrollY>30),{passive:true});
-$("#y").textContent='2014';$$("img[data-logo]").forEach(i=>i.src=LOGO);
+$("#y").textContent='2015';$$("img[data-logo]").forEach(i=>i.src=LOGO);
 $("#f").onsubmit=e=>{e.preventDefault();
  const nm=$("#nm").value.trim(),ph=$("#ph").value.replace(/[\s-]/g,"").replace(/^(\+91|91|0)(?=\d{10}$)/,"");
  const okN=nm.length>1,okP=/^[6-9]\d{9}$/.test(ph);
